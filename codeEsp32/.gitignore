@@ -1,0 +1,56 @@
+# Arduino IDE
+*.ino.bak
+*.ino.orig
+*.ino.local
+
+# Build directories
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Libraries (if using Arduino Library Manager)
+libraries/
+
+# Compiled files
+*.o
+*.d
+*.a
+
+# Backup files
+*.bak
+*.backup
+
+# Serial output logs
+serial_output.txt
+debug_output.txt
+
+# Configuration files with sensitive data
+config.h.local
+secrets.h
+wifi_config.h
+
+# Test files
+test_*.ino
+debug_*.ino
